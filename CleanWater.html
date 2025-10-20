@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CleanWater — устройство для очистки рек</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #00bfff;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      color: #00bfff;
+    }
+
+    /* Новости */
+    #news {
+      background: #f9f9f9;
+    }
+    .news-post {
+      display: flex;
+      flex-wrap: wrap;
+      background: white;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .news-post img {
+      width: 300px;
+      height: auto;
+      object-fit: cover;
+    }
+    .news-content {
+      flex: 1;
+      padding: 20px;
+    }
+    .news-content h3 {
+      margin-top: 0;
+      color: #00bfff;
+    }
+    .date {
+      font-size: 0.9em;
+      color: #666;
+    }
+
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>CleanWater</h1>
+  <p>Программируемое устройство для очистки речных каналов</p>
+</header>
+
+<section id="about">
+  <h2>О проекте</h2>
+  <p>
+    «CleanWater» — это инновационное устройство для автоматической очистки речных каналов 
+    от мусора. Оно сочетает в себе использование 3D-моделирования, микроконтроллеров Arduino 
+    и датчиков для сбора отходов с поверхности воды.
+  </p>
+</section>
+
+<section id="news">
+  <h2>Новости проекта</h2>
+  <div class="news-container">
+
+    <!-- Пост 1 -->
+    <div class="news-post">
+      <img src="images/test1.jpg" alt="Фото этапа работы">
+      <div class="news-content">
+        <h3>Этап 1: Создание 3D-модели</h3>
+        <p>Мы завершили разработку 3D-модели устройства «CleanWater» в SolidWorks. 
+        Визуализация позволяет представить будущую конструкцию и подготовить её к прототипированию.</p>
+        <span class="date">Февраль 2025</span>
+      </div>
+    </div>
+
+    <!-- Пост 2 -->
+    <div class="news-post">
+      <img src="images/test2.jpg" alt="Фото этапа работы">
+      <div class="news-content">
+        <h3>Этап 2: Закупка оборудования</h3>
+        <p>Приобретён компьютер и 3D-принтер для моделирования и печати деталей, а также набор датчиков и модулей Arduino.</p>
+        <span class="date">Март 2025</span>
+      </div>
+    </div>
+
+    <!-- Пост 3 -->
+    <div class="news-post">
+      <img src="images/test3.jpg" alt="Фото этапа работы">
+      <div class="news-content">
+        <h3>Этап 3: Первое тестирование</h3>
+        <p>Проведены испытания сетки и креплений в условиях малой реки. Получены первые данные о работе датчика нагрузки.</p>
+        <span class="date">Апрель 2025</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>Контакты: cleanwater.project@mail.ru | © 2025 CleanWater</p>
+</footer>
+
+</body>
+</html>
